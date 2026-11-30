@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Davante · Campaña de Navidad 2026</title>
+<meta name="description" content="La magia de iluminar cada mesa. Calendario de adviento de la campaña de Navidad de Davante Castellón.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Montserrat:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#172B46;--wine-dark:#101E33;--wine-deep:#0B1625;--gold:#B8662E;--cream:#F0E7D9;--olive:#172B46;
+--serif:'Cormorant Garamond',serif;--script:'Pinyon Script',cursive;--sans:'Montserrat',sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--wine);color:var(--cream);font-family:var(--sans);overflow-x:clip}
+a{color:inherit;text-decoration:none}
+a:hover{opacity:.82}
+button{font-family:inherit;cursor:pointer}
+img{max-width:100%}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+[hidden]{display:none!important}
+.wrap{max-width:none;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+.eyebrow{margin:0 0 20px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;font-weight:500;color:var(--gold)}
+.script{font-family:var(--script);font-weight:400;line-height:1}
+h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0}
+
+/* Precampaña */
+#pre{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:48px 20px;gap:28px;
+background:radial-gradient(ellipse at 50% 30%,#22406B 0,var(--wine) 55%,var(--wine-dark) 100%)}
+#pre img.logo{height:44px;width:auto}
+#pre h1{font-size:clamp(34px,6vw,64px);line-height:1.05}
+#pre h1 .script{font-size:1.9em;color:#fff}
+#pre p.lead{max-width:520px;margin:0;font-size:16px;line-height:1.7}
+.count{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+.count div{min-width:84px;padding:16px 10px;border:1px solid rgba(184,102,46,.6);border-radius:6px;background:rgba(0,0,0,.18)}
+.count strong{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(36px,7vw,56px);line-height:1;color:var(--gold);font-variant-numeric:tabular-nums}
+.count span{display:block;margin-top:8px;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+
+/* Cabecera y hero */
+header.top{border-bottom:1px solid rgba(184,102,46,.28)}
+header.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding-top:14px;padding-bottom:14px}
+header.top img{height:34px;width:auto;display:block}
+nav{display:flex;flex-wrap:wrap;gap:0 26px}
+nav a{padding:14px 0;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:500}
+.hero .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:56px;padding-top:clamp(48px,8vw,96px);padding-bottom:clamp(48px,8vw,96px)}
+.hero-text{flex:1 1 400px;min-width:0}
+.hero h1{font-size:clamp(34px,5vw,56px);line-height:1.05}
+.hero h1 .script{font-size:1.9em;color:#fff}
+.hero p.lead{margin:28px 0 0;max-width:460px;font-size:16px;line-height:1.7}
+.btns{margin-top:32px;display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 30px;border:1px solid var(--gold);border-radius:2px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;color:var(--gold)}
+.btn.fill{background:var(--gold);color:var(--wine);font-weight:600}
+.poster-box{flex:0 1 400px;min-width:0;display:flex;justify-content:center;padding:24px 0}
+.poster{width:min(380px,86%);aspect-ratio:1061/1500;height:auto;object-fit:cover;border:12px solid var(--cream);border-radius:3px;box-shadow:0 24px 60px rgba(0,0,0,.4);transform:rotate(2.5deg);animation:reveal .9s cubic-bezier(.2,.7,.2,1) both}
+.poster-q{display:block;border:0;border-radius:0;box-shadow:none;transform:none;animation:none}
+@keyframes reveal{from{opacity:0;transform:rotate(2.5deg) scale(.92)}to{opacity:1;transform:rotate(2.5deg) scale(1)}}
+@keyframes rise{from{transform:translateY(60px);opacity:0}to{transform:none;opacity:1}}
+
+/* Secciones claras */
+.light{background:var(--cream);color:var(--wine)}
+.light .wrap{max-width:none;padding-top:clamp(64px,9vw,112px);padding-bottom:clamp(48px,7vw,80px)}
+#calendario,#galeria{border-top:1px solid rgba(23,43,70,.15)}
+.head{text-align:center;max-width:620px;margin:0 auto}
+.head .eyebrow{color:var(--olive);font-weight:600;margin-bottom:14px}
+.head h2{font-size:clamp(34px,5vw,52px);line-height:1.1}
+.head h2 .script{font-size:1.5em}
+.head p{margin:18px 0 0;font-size:15px;line-height:1.7;color:var(--olive)}
+
+/* Puertas */
+.doors{list-style:none;max-width:730px;margin:52px auto 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:30px 22px}
+.doors li{margin:0;padding:0;flex:0 0 max(calc((100% - 89px) / 5),100px)}
+.door{display:block;position:relative;width:100%;aspect-ratio:3/4;padding:0;border:0;background:transparent;border-radius:999px 999px 6px 6px}
+.door:disabled{cursor:not-allowed}
+.door .back,.door .leaf{position:absolute;inset:0;border-radius:999px 999px 6px 6px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.door .back{gap:6px;text-align:center;padding:0 14px;background:var(--wine-deep);color:var(--gold);border:1.5px solid var(--wine-deep)}
+.door.open .back{background:var(--wine);border-color:var(--gold)}
+.door .back em{font-style:normal;font-size:10px;letter-spacing:.16em;text-transform:uppercase;font-weight:600}
+.door .back b{font-family:var(--serif);font-size:13px;line-height:1.15;font-weight:600}
+.door .leaf{background:var(--wine);border:1.5px solid rgba(184,102,46,.6);box-shadow:0 8px 20px rgba(23,43,70,.18);transform-origin:left center;transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+.door.today .leaf{border:2px solid var(--gold);box-shadow:0 0 0 5px rgba(184,102,46,.28),0 12px 30px rgba(23,43,70,.4)}
+.door.open .leaf{transform:perspective(700px) rotateY(-58deg)}
+.door:not(.locked):not(.open):hover .leaf,.door:not(.locked):not(.open):focus-visible .leaf{transform:perspective(700px) rotateY(-34deg)}
+.door .n{font-family:var(--serif);font-weight:500;font-size:clamp(34px,3.6vw,48px);line-height:1;color:var(--gold)}
+.door .rule{display:block;width:22px;height:1px;background:var(--gold);margin:7px 0}
+.door .d{font-size:clamp(11px,1.1vw,14px);letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--cream);line-height:1}
+.door svg{margin-top:10px}
+.door:not(.locked) svg{display:none}
+.door .knob{position:absolute;right:14%;top:58%;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+
+/* Concurso */
+.contest{margin-top:72px;background:var(--wine);color:var(--cream);border-radius:6px;padding:clamp(28px,4vw,52px);display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(36px,4vw,52px);align-items:center}
+.medal{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;min-height:320px;padding:28px 20px 24px;background:var(--cream);border-radius:6px;color:var(--wine);text-align:center;box-shadow:inset 0 0 0 1px rgba(23,43,70,.2)}
+.medal svg{display:block;max-width:100%;height:auto}
+.medal .medal-cap{margin:18px 0 0;font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--olive)}
+.medal .medal-w{margin:6px 0 0;font-family:var(--script);font-size:clamp(30px,4vw,40px);line-height:1.1}
+.pill{display:inline-block;padding:6px 14px;border:1px solid var(--gold);border-radius:30px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.contest h3{margin-top:18px;font-size:clamp(30px,4vw,42px);line-height:1.1}
+.contest h3 .script{font-size:1.4em;color:var(--gold)}
+.contest p{margin:16px 0 0;font-size:15px;line-height:1.75;max-width:480px}
+.contest .lights-cap{margin-top:14px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--gold)}
+.lights{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.bulb{width:14px;height:14px;border-radius:50%;border:1px solid #C5C6C8;transition:background-color .6s,box-shadow .6s}
+.bulb.on{background:var(--gold);box-shadow:0 0 10px rgba(184,102,46,.85)}
+.contest p.st{margin-top:22px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--gold)}
+
+/* Galería */
+.albums{list-style:none;margin:48px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:22px 18px}
+.albums li{flex:0 0 max(calc((100% - 73px) / 5),150px);display:flex}
+.tile{display:flex;flex-direction:column;align-items:flex-start;width:100%;padding:22px 20px 20px;border-radius:6px;background:var(--wine);color:var(--cream);border:1px solid var(--gold);transition:transform .3s}
+a.tile:hover,button.tile:hover{transform:translateY(-4px)}
+button.tile{font:inherit;text-align:left;cursor:pointer}
+.tile.off{background:transparent;border:1px dashed #C5C6C8;color:var(--olive)}
+.tile small{font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--gold)}
+.tile.off small{color:var(--olive)}
+.tile .n{margin-top:6px;font-family:var(--serif);font-weight:500;font-size:clamp(48px,5vw,62px);line-height:1;color:var(--gold)}
+.tile.off .n{color:rgba(23,43,70,.5)}
+.tile .rule{display:block;width:26px;height:1px;background:currentColor;margin:10px 0 9px;opacity:.6}
+.tile .d{font-size:clamp(14px,1.3vw,16px);letter-spacing:.14em;text-transform:uppercase;font-weight:600;line-height:1}
+.tile .cta{margin-top:22px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:500}
+.tile.past{background:var(--wine);border-color:var(--wine);color:var(--cream)}
+.tile.past small,.tile.past .n{color:var(--cream)}
+
+/* Popup de galería */
+#gdlg{max-width:980px}
+.gal-card{background:var(--cream);color:var(--wine);border-radius:4px;box-shadow:0 30px 70px rgba(0,0,0,.5);padding:clamp(20px,4vw,40px);max-height:85vh;overflow:auto;animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.gal-card h3{text-align:center;font-size:clamp(26px,3.8vw,38px);line-height:1.15;color:var(--wine)}
+.gal-sub{margin:10px 0 0;text-align:center;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--olive)}
+.gal-grid{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,170px),1fr));gap:14px}
+.gal-item{position:relative;display:block;width:100%;aspect-ratio:4/3;padding:0;border:1px solid rgba(23,43,70,.3);border-radius:4px;overflow:hidden;background:var(--wine-deep);cursor:pointer}
+.gal-item img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.gal-item:hover img{transform:scale(1.04)}
+.gal-item .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(11,22,37,.35)}
+.gal-view{margin-top:24px;text-align:center}
+.gal-view img{display:inline-block;max-width:100%;max-height:60vh;margin-top:16px;border-radius:4px;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.gal-back{min-height:44px;padding:0 22px;border:1px solid var(--wine);border-radius:2px;background:transparent;color:var(--wine);font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+
+footer{border-top:1px solid rgba(184,102,46,.28)}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px;padding-top:40px;padding-bottom:40px}
+footer img{height:30px;width:auto;display:block}
+footer p{margin:0;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+
+/* Carta al abrir una puerta */
+dialog{border:0;padding:0;background:transparent;max-width:800px;width:calc(100% - 32px);overflow:visible;color:var(--olive)}
+dialog::backdrop{background:rgba(11,22,37,.86)}
+.letter-wrap{position:relative}
+.letter-card{background:var(--cream);border-radius:4px;box-shadow:0 30px 70px rgba(0,0,0,.5);padding:clamp(20px,4vw,40px);max-height:80vh;overflow:auto;text-align:center;animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.letter-inner{border:1px solid rgba(23,43,70,.3);padding:clamp(28px,5.5vw,60px) clamp(20px,5.5vw,64px) clamp(36px,5vw,56px)}
+.letter-logo{display:block;height:34px;width:auto;margin:0 auto}
+.letter-card h3{margin:26px 0 0;font-size:clamp(26px,3.8vw,42px);line-height:1.15;letter-spacing:.08em;text-transform:uppercase;color:var(--wine)}
+.letter-rule{margin:24px auto 0;max-width:260px;display:flex;align-items:center;gap:14px}
+.letter-rule span{flex:1;height:1px;background:rgba(23,43,70,.35)}
+.letter-q{margin:26px 0 0;font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(24px,3vw,32px);line-height:1.3;color:var(--wine)}
+.letter-q.end{margin-top:34px}
+.letter-body{margin:32px auto 0;max-width:620px;text-align:left;font-size:clamp(13.5px,1.25vw,15px);line-height:1.85}
+.letter-body p{margin:0}
+.letter-body p+p{margin-top:22px}
+.letter-body em{font-family:var(--serif);font-style:italic;font-weight:500;font-size:1.3em;line-height:1.3;color:var(--wine)}
+.close{position:absolute;top:-22px;right:-14px;z-index:2;width:46px;height:46px;border-radius:50%;background:var(--wine);border:1px solid var(--gold);display:flex;align-items:center;justify-content:center;padding:0}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.poster,.letter-card,.gal-card{animation:none}.gal-item img{transition:none}.door .leaf,.tile,.bulb,.disc{transition:none}}
+@media (max-width:640px){.hero .wrap{gap:24px}.doors{gap:22px 14px}.doors li{flex-basis:max(calc((100% - 28px) / 3),90px)}.albums li{flex-basis:calc((100% - 18px) / 2)}}
+</style>
+</head>
+<body>
+
+<!-- PRECAMPAÑA -->
+<main id="pre" hidden>
+  <img class="logo" src="assets/logo.png" alt="Logotipo de Davante">
+  <p class="eyebrow" style="margin:0">Campaña de Navidad · Davante 2026</p>
+  <h1>La <span class="script">magia</span> de<br><span class="script">iluminar</span><br>cada <span class="script">mesa</span></h1>
+  <p class="lead">Davantín ya está preparando algo. El 1 de diciembre abrimos la primera puerta del calendario.</p>
+  <div class="count" role="timer" aria-label="Cuenta atrás para el lanzamiento">
+    <div><strong id="cd-d">00</strong><span>Días</span></div>
+    <div><strong id="cd-h">00</strong><span>Horas</span></div>
+    <div><strong id="cd-m">00</strong><span>Minutos</span></div>
+    <div><strong id="cd-s">00</strong><span>Segundos</span></div>
+  </div>
+</main>
+
+<!-- WEB -->
+<div id="site" hidden>
+  <header class="top">
+    <div class="wrap">
+      <a href="#top"><img src="assets/logo.png" alt="Logotipo de Davante"></a>
+      <nav aria-label="Principal">
+        <a href="#calendario">Calendario</a>
+        <a href="#galeria">Galería</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-text">
+        <p class="eyebrow">Campaña de Navidad, Davante</p>
+        <h1>La <span class="script">magia</span> de<br><span class="script">iluminar</span><br>cada <span class="script">mesa</span></h1>
+        <p class="lead">Un calendario de adviento con una puerta por día. Cada una esconde una actividad y un mensaje para que todo Davante sume su luz al árbol.</p>
+        <div class="btns">
+          <a class="btn fill" href="#calendario">Abrir la puerta de hoy</a>
+          <a class="btn" href="#galeria">Ver la galería</a>
+        </div>
+      </div>
+      <div class="poster-box" id="posterBox"></div>
+    </div>
+  </section>
+
+  <section class="light" id="calendario">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Calendario de adviento · 1–21 dic</p>
+        <h2>Una puerta, <span class="script">cada día</span></h2>
+        <p>Abre la puerta de hoy para leer la carta de Davantín.</p>
+      </div>
+      <ul class="doors" id="doors" aria-label="Puertas del calendario"></ul>
+
+      <div class="contest">
+        <div class="medal" id="medal">
+          <svg data-dc-tpl="59" role="img" aria-label="Medalla bloqueada hasta el 21 de diciembre" viewBox="0 0 200 290" width="210" height="305" style="display: block;"><defs data-dc-tpl="60"><linearGradient data-dc-tpl="61" id="gRim" x1="0" y1="0" x2="1" y2="1"><stop data-dc-tpl="62" offset="0" stop-color="#f7e3b8"></stop><stop data-dc-tpl="63" offset=".35" stop-color="#B8662E"></stop><stop data-dc-tpl="64" offset=".7" stop-color="#b9843f"></stop><stop data-dc-tpl="65" offset="1" stop-color="#ecc78b"></stop></linearGradient><radialGradient data-dc-tpl="66" id="gField" cx=".38" cy=".3" r=".9"><stop data-dc-tpl="67" offset="0" stop-color="#f1d09a"></stop><stop data-dc-tpl="68" offset=".6" stop-color="#dba762"></stop><stop data-dc-tpl="69" offset="1" stop-color="#c58f4c"></stop></radialGradient><linearGradient data-dc-tpl="70" id="gRib" x1="0" y1="0" x2="1" y2="0"><stop data-dc-tpl="71" offset="0" stop-color="#0B1625"></stop><stop data-dc-tpl="72" offset=".5" stop-color="#22406B"></stop><stop data-dc-tpl="73" offset="1" stop-color="#0B1625"></stop></linearGradient><mask data-dc-tpl="74" id="mD" maskUnits="userSpaceOnUse" x="0" y="0" width="200" height="290"><image data-dc-tpl="75" href="assets/logo.png" x="78" y="148" width="44" height="50" preserveAspectRatio="xMidYMid meet"></image></mask></defs><path data-dc-tpl="76" d="M58 0L100 0L136 112L96 112Z" fill="url(#gRib)"></path><path data-dc-tpl="77" d="M142 0L100 0L64 112L104 112Z" fill="url(#gRib)" opacity=".92"></path><path data-dc-tpl="78" d="M66 0L102 0L136 104" fill="none" stroke="#B8662E" stroke-width="1" stroke-dasharray="2 4" opacity=".8"></path><path data-dc-tpl="79" d="M134 0L98 0L64 104" fill="none" stroke="#B8662E" stroke-width="1" stroke-dasharray="2 4" opacity=".8"></path><g data-dc-tpl="80" style="opacity: 0.5;"><rect data-dc-tpl="81" x="90" y="96" width="20" height="22" rx="8" fill="none" stroke="url(#gRim)" stroke-width="5"></rect><circle data-dc-tpl="82" cx="100" cy="176" r="72" fill="#0B1625" opacity=".35"></circle><circle data-dc-tpl="83" cx="100" cy="172" r="72" fill="url(#gRim)"></circle><circle data-dc-tpl="84" cx="100" cy="172" r="67" fill="none" stroke="#8d5f2a" stroke-width="3" stroke-dasharray="0.1 6.1" stroke-linecap="round"></circle><circle data-dc-tpl="85" cx="100" cy="172" r="61" fill="url(#gRim)"></circle><circle data-dc-tpl="86" cx="100" cy="172" r="60" fill="none" stroke="#7a4f20" stroke-width=".8" opacity=".7"></circle><circle data-dc-tpl="87" cx="100" cy="172" r="46" fill="url(#gField)"></circle><circle data-dc-tpl="88" cx="100" cy="172" r="46" fill="none" stroke="#9a6a30" stroke-width="1"></circle><g data-dc-tpl="89" fill="#8d5f2a" opacity=".85"><ellipse data-dc-tpl="90" cx="119.5" cy="220.2" rx="6.2" ry="2.3" transform="rotate(-50.0 119.5 220.2)"></ellipse><ellipse data-dc-tpl="91" cx="131.3" cy="213.5" rx="6.2" ry="2.3" transform="rotate(-65.0 131.3 213.5)"></ellipse><ellipse data-dc-tpl="92" cx="141.0" cy="204.0" rx="6.2" ry="2.3" transform="rotate(-80.0 141.0 204.0)"></ellipse><ellipse data-dc-tpl="93" cx="147.9" cy="192.3" rx="6.2" ry="2.3" transform="rotate(-95.0 147.9 192.3)"></ellipse><ellipse data-dc-tpl="94" cx="151.5" cy="179.2" rx="6.2" ry="2.3" transform="rotate(-110.0 151.5 179.2)"></ellipse><ellipse data-dc-tpl="95" cx="151.6" cy="165.7" rx="6.2" ry="2.3" transform="rotate(-125.0 151.6 165.7)"></ellipse><ellipse data-dc-tpl="96" cx="148.2" cy="152.5" rx="6.2" ry="2.3" transform="rotate(-140.0 148.2 152.5)"></ellipse><ellipse data-dc-tpl="97" cx="141.5" cy="140.7" rx="6.2" ry="2.3" transform="rotate(-155.0 141.5 140.7)"></ellipse><ellipse data-dc-tpl="98" cx="132.0" cy="131.0" rx="6.2" ry="2.3" transform="rotate(-170.0 132.0 131.0)"></ellipse><ellipse data-dc-tpl="99" cx="80.5" cy="220.2" rx="6.2" ry="2.3" transform="rotate(50.0 80.5 220.2)"></ellipse><ellipse data-dc-tpl="100" cx="68.7" cy="213.5" rx="6.2" ry="2.3" transform="rotate(65.0 68.7 213.5)"></ellipse><ellipse data-dc-tpl="101" cx="59.0" cy="204.0" rx="6.2" ry="2.3" transform="rotate(80.0 59.0 204.0)"></ellipse><ellipse data-dc-tpl="102" cx="52.1" cy="192.3" rx="6.2" ry="2.3" transform="rotate(95.0 52.1 192.3)"></ellipse><ellipse data-dc-tpl="103" cx="48.5" cy="179.2" rx="6.2" ry="2.3" transform="rotate(110.0 48.5 179.2)"></ellipse><ellipse data-dc-tpl="104" cx="48.4" cy="165.7" rx="6.2" ry="2.3" transform="rotate(125.0 48.4 165.7)"></ellipse><ellipse data-dc-tpl="105" cx="51.8" cy="152.5" rx="6.2" ry="2.3" transform="rotate(140.0 51.8 152.5)"></ellipse><ellipse data-dc-tpl="106" cx="58.5" cy="140.7" rx="6.2" ry="2.3" transform="rotate(155.0 58.5 140.7)"></ellipse><ellipse data-dc-tpl="107" cx="68.0" cy="131.0" rx="6.2" ry="2.3" transform="rotate(170.0 68.0 131.0)"></ellipse></g><g data-dc-tpl="108"><rect data-dc-tpl="109" x="0" y="0" width="200" height="290" fill="#fbe9c4" mask="url(#mD)" transform="translate(-1 -1)" opacity=".85"></rect><rect data-dc-tpl="110" x="0" y="0" width="200" height="290" fill="#8d5f2a" mask="url(#mD)" transform="translate(1.2 1.4)" opacity=".9"></rect><rect data-dc-tpl="111" x="0" y="0" width="200" height="290" fill="#cf9852" mask="url(#mD)"></rect></g></g><g data-dc-tpl="112" style="opacity: 1;"><circle data-dc-tpl="113" cx="150" cy="232" r="22" fill="#172B46" stroke="#B8662E" stroke-width="2"></circle><g data-dc-tpl="114" fill="none" stroke="#B8662E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect data-dc-tpl="115" x="140" y="230" width="20" height="15" rx="2.5"></rect><path data-dc-tpl="116" d="M144 230v-5a6 6 0 0 1 12 0v5"></path></g></g><g data-dc-tpl="117" fill="#B8662E" style="opacity: 0;"><path data-dc-tpl="118" d="M28 150l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"></path><path data-dc-tpl="119" d="M176 128l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"></path><path data-dc-tpl="120" d="M166 238l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"></path></g></svg>
+          <p class="medal-cap">Ciclo ganador</p>
+          <p class="medal-w" id="winner">· · ·</p>
+        </div>
+        <div>
+          <span class="pill">Concurso de puertas</span>
+          <h3>Decora la puerta de <span class="script">tu clase</span></h3>
+          <p>Cada clase decora la puerta de su aula con el espíritu de la Navidad. Aquí anunciaremos el premio y el ciclo que se lleva la medalla.</p>
+          <p class="st" id="contestStatus"></p>
+          <div class="lights" id="lights" aria-hidden="true"></div>
+          <p class="lights-cap" id="lightsText"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="light" id="galeria">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Fotos y vídeos</p>
+        <h2>Galería <span class="script">día a día</span></h2>
+        <p>Elige un día para ver sus fotos y vídeos. Los vídeos se abren en YouTube.</p>
+      </div>
+      <ul class="albums" id="albums" aria-label="Galería por día"></ul>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <a href="#top"><img src="assets/logo.png" alt="Davante, volver arriba"></a>
+      <p>Campaña de Navidad 2026 · La magia de iluminar cada mesa</p>
+    </div>
+  </footer>
+
+  <dialog id="dlg" aria-labelledby="dlgTitle">
+    <div class="letter-wrap">
+      <article class="letter-card">
+        <div class="letter-inner">
+          <img class="letter-logo" src="assets/logo.png" alt="Davante" width="34" height="34">
+          <h3 id="dlgTitle">¡Nuestra Navidad toma forma!</h3>
+          <div class="letter-rule" aria-hidden="true">
+            <span></span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#172B46" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg>
+            <span></span>
+          </div>
+          <p class="letter-q">¡La creatividad ha llenado de espíritu navideño cada rincón de DAVANTE!</p>
+          <div class="letter-body">
+            <p>Ha llegado el momento de poner punto final a la decoración de nuestras puertas y mesas. El concurso de puertas navideñas y la ambientación de las aulas llegan a su fin. A partir de ahora, las decoraciones quedan cerradas y no podrán realizarse más modificaciones. <em>¡Es hora de dejar que vuestras creaciones hablen por sí solas!</em></p>
+            <p>Pero nuestra aventura todavía continúa. Recordad que cada clase tiene una pequeña misión pendiente: terminar de decorar la bola que Davantín ha dejado preparada. <em>¡No olvidéis darle vuestro toque especial, porque muy pronto descubriremos qué nos tiene preparado con ella!</em></p>
+            <p>Y esto no acaba aquí… Durante los próximos días llegarán nuevas actividades, sorpresas y momentos para compartir.</p>
+          </div>
+          <p class="letter-q end">¡Permaneced atentos, porque todavía nos queda mucha Navidad por iluminar en DAVANTE!</p>
+        </div>
+      </article>
+      <button class="close" id="dlgClose" type="button" aria-label="Cerrar carta">
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F0E7D9" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </dialog>
+
+  <dialog id="gdlg" aria-labelledby="gTitle">
+    <div class="letter-wrap">
+      <article class="gal-card">
+        <h3 id="gTitle"></h3>
+        <p class="gal-sub" id="gSub"></p>
+        <ul class="gal-grid" id="gGrid"></ul>
+        <div class="gal-view" id="gView" hidden>
+          <button class="gal-back" id="gBack" type="button">← Volver a la galería</button>
+          <img id="gBig" alt="">
+        </div>
+      </article>
+      <button class="close" id="gClose" type="button" aria-label="Cerrar galería">
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F0E7D9" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </dialog>
+</div>
+
+<script src="imagenes/galeria.js"></script>
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- Configuración ---------- */
+  var LAUNCH = Date.parse('2026-12-01T00:00:00+01:00'); // lanzamiento oficial
+  var POSTER = Date.parse('2026-12-02T00:00:00+01:00'); // se revela el cartel
+  var VOTE_DAY = 18;                                    // votación y fallo del concurso
+  var WINNER = '';                                      // rellenar con el ciclo ganador tras el fallo
+
+  /* Puertas. album: URL de la carpeta compartida de fotos y vídeos (vacío = "en preparación"). */
+  var DAYS = [
+    { n: 1,  tag: 'Apertura',    title: 'Se abre la web',                album: '' },
+    { n: 2,  tag: 'Cartel',      title: 'Se revela el cartel',           album: '' },
+    { n: 3,  tag: 'Lanzamiento', title: 'Lanzamiento oficial',           album: '' },
+    { n: 4,  tag: 'Decoración',  title: 'Decoramos puertas y aulas',     album: '' },
+    { n: 7,  tag: 'Pista 1',     title: 'Dónde trabajaba la oficina',    album: '' },
+    { n: 9,  tag: 'Pista 2',     title: 'El objeto de Davantín',         album: '' },
+    { n: 10, tag: 'Pista 3',     title: 'Sobres y bolas',                album: '' },
+    { n: 11, tag: 'Reto',        title: 'Cierre de aulas y reto de ropa', album: '' },
+    { n: 14, tag: 'Árbol',       title: 'Encendemos el árbol',           album: '' },
+    { n: 15, tag: 'Pista',       title: 'Nueva pista de Davantín',       album: '' },
+    { n: 16, tag: 'Pista',       title: 'Nueva pista de Davantín',       album: '' },
+    { n: 17, tag: 'Pista',       title: 'Última pista',                  album: '' },
+    { n: 18, tag: 'Concurso',    title: 'Votación de puertas',           album: '' },
+    { n: 21, tag: 'Solidaridad', title: 'Premios solidarios',            album: '' }
+  ];
+
+  /* ---------- Fecha (Europe/Madrid) ---------- */
+  // ?fecha=2026-12-08 (a mediodía) o ?fecha=2026-11-30T23:59:50 permiten simular un momento para probar.
+  var qs = new URLSearchParams(location.search).get('fecha');
+  var offset = 0;
+  if (qs && /^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2}(:\d{2})?)?$/.test(qs)) {
+    var simStr = qs.indexOf('T') === -1 ? qs + 'T12:00:00' : (qs.length === 16 ? qs + ':00' : qs);
+    var sim = Date.parse(simStr + '+01:00');
+    if (!isNaN(sim)) offset = sim - Date.now();
+  }
+  function nowMs() { return Date.now() + offset; }
+
+  var fmt = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Madrid', year: 'numeric', month: 'numeric', day: 'numeric' });
+  function decemberDay(ms) {
+    var o = {};
+    fmt.formatToParts(new Date(ms)).forEach(function (p) { o[p.type] = Number(p.value); });
+    if (o.year < 2026 || (o.year === 2026 && o.month < 12)) return 0;
+    if (o.year > 2026 || o.month > 12) return 31;
+    return o.day;
+  }
+
+  /* ---------- Utilidades ---------- */
+  function $(id) { return document.getElementById(id); }
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  function pad(n) { return String(n).padStart(2, '0'); }
+  var LOCK = '<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B8662E" stroke-width="1.8"><rect x="5" y="11" width="14" height="9" rx="1.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
+
+  /* ---------- Estado ---------- */
+  var current = null;
+  var lastDay = 0;
+  var opened = {}; // puertas abiertas en esta sesión, por número de día
+
+  /* ---------- Render ---------- */
+  function renderPoster(revealed) {
+    var box = $('posterBox');
+    box.textContent = '';
+    if (revealed) {
+      var img = el('img', 'poster');
+      img.src = 'imagenes/' + encodeURIComponent('CARTEL-CAMPAÑA-NAVIDAD-_1_.webp');
+      img.alt = 'Cartel de la campaña: la magia de iluminar cada mesa';
+      img.width = 1061; img.height = 1500;
+      box.appendChild(img);
+    } 
+    else {
+      var q = el('img', 'poster poster-q');
+      q.src = 'imagenes/' + encodeURIComponent('Cartel-interrogante.webp');
+      q.alt = 'Cartel oculto hasta el día de la revelación';
+      q.width = 1061; q.height = 1500;
+      box.appendChild(q);
+    }
+  }
+
+  function renderDoors(day) {
+    var ul = $('doors'); ul.textContent = '';
+    DAYS.forEach(function (d) {
+      var locked = d.n > day;
+      var isToday = d.n === day;
+      var open = !locked && (d.n < day || !!opened[d.n]);
+      var li = el('li');
+      var b = el('button', 'door' + (locked ? ' locked' : '') + (isToday ? ' today' : '') + (open ? ' open' : ''));
+      b.type = 'button';
+      b.disabled = locked;
+      b.setAttribute('aria-label', locked
+        ? 'Día ' + d.n + ', cerrada hasta el ' + d.n + ' de diciembre'
+        : isToday && !open ? 'Día ' + d.n + ', hoy: abrir la carta'
+        : 'Día ' + d.n + ': ver la carta');
+      var back = el('span', 'back');
+      back.appendChild(el('em', '', locked ? 'Cerrada' : open ? d.tag : 'Hoy'));
+      back.appendChild(el('b', '', locked ? 'Próximamente' : open ? d.title : '¡Ábrela!'));
+      var leaf = el('span', 'leaf');
+      leaf.appendChild(el('span', 'n', String(DAYS.indexOf(d) + 1)));
+      leaf.appendChild(el('span', 'rule'));
+      leaf.appendChild(el('span', 'd', d.n + ' dic'));
+      leaf.insertAdjacentHTML('beforeend', LOCK);
+      leaf.appendChild(el('span', 'knob'));
+      b.appendChild(back);
+      b.appendChild(leaf);
+      b.addEventListener('click', function () {
+        opened[d.n] = true;
+        renderDoors(lastDay);
+        openLetter();
+      });
+      li.appendChild(b);
+      ul.appendChild(li);
+    });
+  }
+
+  function renderAlbums(day) {
+    var ul = $('albums'); ul.textContent = '';
+    DAYS.forEach(function (d) {
+      var live = d.n <= day;
+      var li = el('li');
+      var t;
+      var hasMedia = mediaOf(d.n).length > 0;
+      if (live && hasMedia) {
+        t = el('button', d.n < day ? 'tile past' : 'tile');
+        t.type = 'button';
+        t.setAttribute('aria-label', 'Día ' + (DAYS.indexOf(d) + 1) + ', ' + d.n + ' de diciembre: ver fotos y vídeos');
+        t.addEventListener('click', function () { openGallery(d); });
+      } else if (live && d.album) {
+        t = el('a', d.n < day ? 'tile past' : 'tile');
+        t.href = d.album; t.target = '_blank'; t.rel = 'noopener noreferrer';
+        t.setAttribute('aria-label', 'Día ' + d.n + ', ' + d.n + ' de diciembre: ver fotos y vídeos');
+      } else {
+        t = el('div', d.n < day ? 'tile past' : 'tile off');
+      }
+      t.appendChild(el('small', '', d.n === day ? 'Hoy · Día' : 'Día'));
+      t.appendChild(el('span', 'n', String(DAYS.indexOf(d) + 1)));
+      t.appendChild(el('span', 'rule'));
+      t.appendChild(el('span', 'd', d.n + ' dic'));
+      t.appendChild(el('span', 'cta', live && hasMedia ? 'Ver fotos y vídeos' : live && d.album ? 'Ver fotos y vídeos ↗' : live ? 'Álbum en preparación' : 'Próximamente'));
+      li.appendChild(t);
+      ul.appendChild(li);
+    });
+  }
+
+  function renderLights(day) {
+    var host = $('lights'); host.textContent = '';
+    var lit = 0;
+    DAYS.forEach(function (d) {
+      var on = d.n <= day;
+      if (on) lit++;
+      host.appendChild(el('span', 'bulb' + (on ? ' on' : '')));
+    });
+    $('lightsText').textContent = 'Luces encendidas: ' + lit + ' de ' + DAYS.length;
+  }
+
+  function renderContest(day) {
+    var done = day >= VOTE_DAY;
+    var won = done && WINNER !== '';
+    $('medal').classList.toggle('won', won);
+    $('winner').textContent = won ? WINNER : '· · ·';
+    $('contestStatus').textContent = won
+      ? '¡Ya tenemos ciclo ganador!'
+      : done ? 'Votación y fallo: hoy se anuncia el ciclo ganador'
+      : 'Medalla bloqueada · se revela el ' + VOTE_DAY + ' de diciembre · faltan ' + (VOTE_DAY - day) + (VOTE_DAY - day === 1 ? ' día' : ' días');
+  }
+
+  /* ---------- Carta ---------- */
+  var dlg = $('dlg');
+  function openLetter() {
+    if (typeof dlg.showModal === 'function') dlg.showModal(); else dlg.setAttribute('open', '');
+  }
+  $('dlgClose').addEventListener('click', function () { dlg.close(); });
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+
+  /* ---------- Galería (popup) ---------- */
+  // window.GALERIA lo genera generar-galeria.js a partir de la carpeta imagenes/.
+  var GALERIA = (window.GALERIA && typeof window.GALERIA === 'object') ? window.GALERIA : {};
+  function mediaOf(n) {
+    var list = GALERIA[n];
+    return Array.isArray(list) ? list : [];
+  }
+
+  var gdlg = $('gdlg');
+  var PLAY = '<svg aria-hidden="true" width="44" height="44" viewBox="0 0 44 44"><circle cx="22" cy="22" r="21" fill="#172B46" stroke="#B8662E" stroke-width="1.5"/><path d="M18 14l13 8-13 8z" fill="#B8662E"/></svg>';
+
+  function showGrid() {
+    $('gView').hidden = true;
+    $('gGrid').hidden = false;
+  }
+
+  function showPhoto(src, alt) {
+    var big = $('gBig');
+    big.src = src;
+    big.alt = alt;
+    $('gGrid').hidden = true;
+    $('gView').hidden = false;
+    $('gBack').focus();
+  }
+
+  function openGallery(d) {
+    var items = mediaOf(d.n);
+    var grid = $('gGrid');
+    grid.textContent = '';
+    $('gTitle').textContent = 'Día ' + (DAYS.indexOf(d) + 1) + ' · ' + d.n + ' de diciembre';
+    var photos = items.filter(function (m) { return m.tipo === 'foto'; }).length;
+    var clips = items.filter(function (m) { return m.tipo === 'video'; }).length;
+    $('gSub').textContent = photos + (photos === 1 ? ' foto' : ' fotos') + ' · ' + clips + (clips === 1 ? ' vídeo' : ' vídeos');
+
+    items.forEach(function (m, i) {
+      var li = el('li');
+      var node;
+      var label = (m.tipo === 'video' ? 'Vídeo ' : 'Foto ') + (i + 1) + ' del día ' + d.n + ' de diciembre';
+      if (m.tipo === 'video' && /^https?:\/\//i.test(m.url || '')) {
+        node = el('a', 'gal-item video');
+        node.href = m.url; node.target = '_blank'; node.rel = 'noopener noreferrer';
+        node.setAttribute('aria-label', label + ': ver en YouTube');
+      } else if (m.tipo === 'foto') {
+        node = el('button', 'gal-item');
+        node.type = 'button';
+        node.setAttribute('aria-label', label + ': ampliar');
+        node.addEventListener('click', function () { showPhoto(m.src, label); });
+      } else {
+        return;
+      }
+      var img = el('img');
+      img.src = String(m.src);
+      img.alt = '';
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      node.appendChild(img);
+      if (m.tipo === 'video') {
+        var play = el('span', 'play');
+        play.setAttribute('aria-hidden', 'true');
+        play.insertAdjacentHTML('beforeend', PLAY);
+        node.appendChild(play);
+      }
+      li.appendChild(node);
+      grid.appendChild(li);
+    });
+
+    showGrid();
+    if (typeof gdlg.showModal === 'function') gdlg.showModal(); else gdlg.setAttribute('open', '');
+  }
+
+  $('gBack').addEventListener('click', showGrid);
+  $('gClose').addEventListener('click', function () { gdlg.close(); });
+  gdlg.addEventListener('click', function (e) { if (e.target === gdlg) gdlg.close(); });
+
+  /* ---------- Estado global ---------- */
+  function render() {
+    var t = nowMs();
+    var pre = t < LAUNCH;
+    $('pre').hidden = !pre;
+    $('site').hidden = pre;
+    if (pre) return;
+    var day = decemberDay(t);
+    var state = day + '|' + (t >= POSTER);
+    if (state === current) return;
+    current = state;
+    lastDay = day;
+    renderPoster(t >= POSTER);
+    renderDoors(day);
+    renderAlbums(day);
+    renderLights(day);
+    renderContest(day);
+  }
+
+  function tick() {
+    var diff = LAUNCH - nowMs();
+    if (diff > 0) {
+      var s = Math.floor(diff / 1000);
+      $('cd-d').textContent = pad(Math.floor(s / 86400));
+      $('cd-h').textContent = pad(Math.floor(s % 86400 / 3600));
+      $('cd-m').textContent = pad(Math.floor(s % 3600 / 60));
+      $('cd-s').textContent = pad(s % 60);
+    }
+    render();
+  }
+
+  tick();
+  setInterval(tick, 1000);
+})();
+</script>
+</body>
+</html>
