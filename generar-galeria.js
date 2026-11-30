@@ -47,6 +47,7 @@ function leerVideos() {
       avisar('videos.txt, línea ' + (i + 1) + ': falta el separador "|". Formato: archivo | url');
       return;
     }
+    
     const archivo = texto.slice(0, corte).trim();
     const url = texto.slice(corte + 1).trim();
     if (!URL_YOUTUBE.test(url)) {
