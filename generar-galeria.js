@@ -2,11 +2,16 @@
 'use strict';
 
 /*
- * Genera imagenes/galeria.js a partir del contenido de la carpeta imagenes/.
+ * Programa realizado por la clase de 2ºDAM del centro Davante Castellón de la Plana.
+ * 
+ * Fecha: 30/11/2026
+ * 
+ * Genera el archivo galeria.js a partir del contenido de la carpeta imagenes/.
  *
  * Convención de nombres: el nombre de cada archivo empieza por el día real
- * de la puerta (el de la fecha de diciembre), con dos dígitos y un separador.
- *   01-entrada.webp, 07-foto-1.avif, 09-video-sorpresa.webp ...
+ * de la puerta (no por el número de puerta!!!OJO!!!), con dos dígitos y un separador (-).
+ * 
+ * EJEMPLOS: 01-entrada.webp, 07-foto-1.avif, 09-video-sorpresa.webp ...
  *
  * Vídeos: la miniatura se guarda como imagen normal y se enlaza a YouTube
  * en imagenes/videos.txt, con una línea por vídeo:
