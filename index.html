@@ -5,7 +5,7 @@
  *
  * Pagina web con su estructura html y diseños css
  -->
- 
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -311,8 +311,8 @@ dialog::backdrop{background:rgba(11,22,37,.86)}
   /* ---------- Configuración ---------- */
   var LAUNCH = Date.parse('2026-12-01T00:00:00+01:00'); // lanzamiento oficial
   var POSTER = Date.parse('2026-12-02T00:00:00+01:00'); // se revela el cartel
-  var VOTE_DAY = 18;                                    // votación y fallo del concurso
-  var WINNER = '';                                      // rellenar con el ciclo ganador tras el fallo
+  var VOTE_DAY = 18;                                    // votación y decisión definitiva del concurso
+  var WINNER = '';                                      // rellenar con el ciclo ganador tras la votaciñon
 
   /* Puertas. album: URL de la carpeta compartida de fotos y vídeos (vacío = "en preparación"). */
   var DAYS = [
@@ -470,7 +470,7 @@ dialog::backdrop{background:rgba(11,22,37,.86)}
     $('winner').textContent = won ? WINNER : '· · ·';
     $('contestStatus').textContent = won
       ? '¡Ya tenemos ciclo ganador!'
-      : done ? 'Votación y fallo: hoy se anuncia el ciclo ganador'
+      : done ? 'Votación y decisión definitiva: hoy se anuncia el ciclo ganador'
       : 'Medalla bloqueada · se revela el ' + VOTE_DAY + ' de diciembre · faltan ' + (VOTE_DAY - day) + (VOTE_DAY - day === 1 ? ' día' : ' días');
   }
 
