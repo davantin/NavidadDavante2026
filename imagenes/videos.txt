@@ -1,0 +1,2 @@
+# Formato: archivo | url de YouTube. Una línea por vídeo.
+01-teaser.webp | https://youtu.be/IJ6PjnFfT38

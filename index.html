@@ -103,22 +103,25 @@
       <article class="letter-card">
         <div class="letter-inner">
           <img class="letter-logo" src="assets/logo.png" alt="Davante" width="34" height="34">
-          <h3 id="dlgTitle">¡Nuestra Navidad toma forma!</h3>
+          <h3 id="dlgTitle"></h3>
           <div class="letter-rule" aria-hidden="true">
             <span></span>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="#172B46" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg>
             <span></span>
           </div>
-          <p class="letter-q">¡La creatividad ha llenado de espíritu navideño cada rincón de DAVANTE!</p>
-          <div class="letter-body">
-            <p>Ha llegado el momento de poner punto final a la decoración de nuestras puertas y mesas. El concurso de puertas navideñas y la ambientación de las aulas llegan a su fin. A partir de ahora, las decoraciones quedan cerradas y no podrán realizarse más modificaciones. <em>¡Es hora de dejar que vuestras creaciones hablen por sí solas!</em></p>
-            <p>Pero nuestra aventura todavía continúa. Recordad que cada clase tiene una pequeña misión pendiente: terminar de decorar la bola que Davantín ha dejado preparada. <em>¡No olvidéis darle vuestro toque especial, porque muy pronto descubriremos qué nos tiene preparado con ella!</em></p>
-            <p>Y esto no acaba aquí… Durante los próximos días llegarán nuevas actividades, sorpresas y momentos para compartir.</p>
-          </div>
-          <p class="letter-q end">¡Permaneced atentos, porque todavía nos queda mucha Navidad por iluminar en DAVANTE!</p>
+          <div class="letter-body" id="dlgBody"></div>
         </div>
       </article>
       <button class="close" id="dlgClose" type="button" aria-label="Cerrar carta">
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F0E7D9" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </dialog>
+
+  <dialog id="pdlg" aria-label="Cartel de la campaña">
+    <div class="letter-wrap">
+      <img id="pBig" alt="" style="display:block;max-width:min(90vw,560px);max-height:85vh;height:auto;border-radius:12px">
+      <button class="close" id="pClose" type="button" aria-label="Cerrar cartel">
         <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F0E7D9" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
     </div>
@@ -170,6 +173,148 @@
     { n: 18, tag: 'Concurso',    title: 'Votación de puertas',           album: '' },
     { n: 21, tag: 'Solidaridad', title: 'Premios solidarios',            album: '' }
   ];
+
+  /* ---------- Cartas de Davantín (texto de cada día) ---------- */
+  var LETTERS = {
+    4: {
+      title: 'Inicio de la decoración de las puertas y la llegada de Davantín',
+      paragraphs: [
+        '¡HOLA, FAMILIA DAVANTE!',
+        'Mi nombre es Davantín y soy un pequeño elfo navideño. Llevo más de 300 años recorriendo el mundo, llevando conmigo la magia y la ilusión de la Navidad.',
+        'Esta vez, mi aventura me ha traído hasta DAVANTE Castellón, un lugar lleno de talento, sueños y personas maravillosas. ¡Estoy encantado de comenzar esta nueva historia con vosotros!',
+        'Pero ahora que tengo un nuevo hogar, ¡necesito vuestra ayuda para llenarlo de magia!',
+        '¡Ha llegado el momento de dar comienzo al concurso de puertas y mesas navideñas! Cada clase podrá transformar su puerta y decorar su mesa con creatividad, originalidad y mucho espíritu navideño. Eso sí, os invito a utilizar materiales reciclados y sostenibles para cuidar también de nuestro entorno.',
+        'Estoy deseando descubrir vuestras creaciones. ¡Las más especiales tendrán una recompensa muy deliciosa!',
+        '¿Me ayudáis a convertir Davante en un lugar lleno de magia?',
+        '¡ESTA NAVIDAD, VAMOS A ILUMINAR CADA MESA!'
+      ]
+    },
+    7: {
+      title: 'Episodio 1: ¿Dónde trabaja Davantín?',
+      paragraphs: [
+        '¡Hola de nuevo, familia DAVANTE!',
+        '¡Qué alegría volver a encontrarme con vosotros! Hoy quiero contaros un poquito más sobre mí y sobre uno de mis lugares favoritos de todo el mundo: mi taller navideño.',
+        'Allí paso gran parte del año preparando la Navidad. Me encanta dibujar, construir, montar y reparar juguetes para que todo esté listo cuando llegue el momento de repartir ilusión. ¡No os imagináis la cantidad de cosas que se pueden crear cuando se trabaja con imaginación y un poquito de magia!',
+        'Pero hay un lugar de mi taller que es especialmente importante para mí. Es donde nacen mis mejores ideas, donde doy forma a mis creaciones y donde paso horas trabajando. Tiene patas, pero nunca se mueve; siempre está en el mismo sitio, esperando a que alguien se siente a crear algo extraordinario.',
+        'Y ahora que estoy en DAVANTE, me he dado cuenta de que vosotros también tenéis un lugar parecido, uno donde compartís ideas, aprendéis y trabajáis juntos cada día.',
+        '¿Os imagináis de qué lugar estoy hablando?',
+        '¡Quizás debáis empezar a mirar vuestro alrededor con un poquito más de atención! Nunca se sabe dónde puede esconderse un pedacito de magia...'
+      ]
+    },
+    9: {
+      title: 'Episodio 2: ¿Qué ha dejado preparado Davantín?',
+      paragraphs: [
+        '¡Hola de nuevo, familia DAVANTE!',
+        '¡Qué ilusión seguir compartiendo esta aventura con vosotros! Hoy quiero contaros un poquito más sobre mi taller navideño. Allí, cada creación comienza de una manera muy especial: con una pieza que todavía no tiene color, ni personalidad, ni una historia que contar. Es un pequeño lienzo que espera unas manos creativas capaces de darle vida.',
+        'Y como sé que en DAVANTE hay mucho talento, he querido dejaros algo preparado. Un pequeño recipiente de sueños que todavía no sabe en qué se convertirá. No tiene secretos propios, pero puede guardar alguno en su interior. No necesita patas para mantenerse en su sitio y, aunque parece ligero como el aire, está hecho para acompañar algo mucho más grande.',
+        'Además, lleva consigo un pequeño compañero que le permitirá elevarse y encontrar su lugar cuando llegue el momento.',
+        '¿Ya os hacéis una idea de lo que os he dejado?',
+        '¡Recordad que algunas de las creaciones más especiales comienzan siendo una simple idea!'
+      ]
+    },
+    10: {
+      title: 'Último capítulo: entrega de la bola y decoración de esta misma',
+      paragraphs: [
+        'Hello, DAVANTE family!',
+        'The time has come to discover the last secret of my workshop!',
+        'Do you remember when I told you that every creation starts with a little piece waiting to come to life? Well, after a lot of work and preparation, I have decided that this year I will not make some of my most special creations alone.',
+        'I want to give you a special task. This time, you will use your imagination, colours and creativity to make something unique. Because every person is different, and every creation is special!',
+        'That is why I have prepared a small piece for every classroom. It is waiting for your ideas and a little bit of magic to become something amazing.',
+        'But wait... my mission is not finished yet! When all the creations are ready, they will come together in one special place to become part of something much bigger.',
+        'And now, here is your next clue:',
+        'Your surprise is waiting where a draw-er lives.',
+        'Are you ready to bring your own creation to life?',
+        'The magic of making every table shine starts with YOU!',
+        'See you soon!',
+        'Davantín'
+      ]
+    },
+    11: {
+      title: 'Fin de decoración de puertas y mesas y comienzo de actividades navideñas',
+      paragraphs: [
+        '¡HOLA DE NUEVO, FAMILIA DAVANTE!',
+        '¡Menuda aventura estamos viviendo! He estado viendo cómo, poco a poco, cada rincón de DAVANTE se ha llenado de creatividad, ilusión y espíritu navideño. ¡Me habéis dejado sorprendido con tanto talento!',
+        'Ha llegado la hora de poner el punto final a la decoración de nuestras puertas y mesas navideñas. A partir de ahora, las creaciones quedan oficialmente cerradas y no podrán realizarse más modificaciones. ¡Es momento de dejar que vuestro trabajo y vuestra imaginación hablen por sí solos!',
+        '¡PERO NO TAN RÁPIDO! TODAVÍA TENEMOS UNA MISIÓN PENDIENTE...',
+        '¿Recordáis aquella bola que os dejé preparada? Cada clase tiene todavía un pequeño reto: terminar de decorarla y darle ese toque especial que la haga única. ¡Estoy deseando descubrir vuestras creaciones!',
+        'Y esto no acaba aquí... Tengo preparadas nuevas actividades y algunas sorpresas para los próximos días. Por cierto, ¡marcad el lunes 14 en vuestro calendario! Quiero veros luciendo alguna prenda de color rojo para llenar DAVANTE de espíritu navideño. ¡Camisas, jerséis, bufandas o cualquier detalle rojo será bienvenido!',
+        '¡Permaneced atentos, familia Davante, porque todavía nos queda mucha Navidad por iluminar!',
+        '¡ESTA NAVIDAD, VAMOS A ILUMINAR CADA MESA!'
+      ]
+    },
+    14: {
+      title: 'Acabar bolas y colocarlas',
+      paragraphs: [
+        '¡HOLA, FAMILIA DAVANTE!',
+        '¡Qué emoción ver cómo mis pequeñas sorpresas han ido cobrando vida gracias a vuestra imaginación y creatividad! Cuando llegué, cada una de estas piezas esperaba encontrar unas manos capaces de darle color y personalidad. ¡Y vaya si lo habéis conseguido!',
+        '¡Hoy es un día muy especial, porque damos comienzo oficialmente a las actividades navideñas de DAVANTE!',
+        'Pero antes tenemos una última misión: dejar vuestras creaciones terminadas y listas para ocupar su lugar en nuestro árbol de Navidad. Cada bola representa un poquito de vuestra clase, de vuestras ideas y de todo lo que podéis conseguir cuando trabajáis juntos.',
+        '¡Y ATENCIÓN, QUE ESTO NO HA HECHO MÁS QUE EMPEZAR!',
+        'Por cierto, ¡me ha encantado ver vuestros calcetines divertidos y navideños! ¡Menudo desfile de creatividad! Pero no os confiéis, porque ya tengo preparado un nuevo reto para el martes 15. Esta vez quiero que saquéis vuestro lado más navideño y vengáis con vuestros mejores complementos navideños. Renos, árboles, copos de nieve, luces... ¡Todo vale! Quiero ver tanto color y alegría que hasta a mí me entren ganas de cambiar mi traje de elfo.',
+        'Yo estaré muy pendiente de todo lo que suceda por aquí. Todavía nos esperan muchas sorpresas y momentos para compartir, así que no perdáis de vista esta aventura.',
+        '¡QUE CONTINÚE LA MAGIA!',
+        '¡ESTA NAVIDAD, VAMOS A ILUMINAR CADA MESA!'
+      ]
+    },
+    15: {
+      title: 'Evaluación de la actividad del día 14 y propuesta de prenda verde',
+      paragraphs: [
+        '¡Por todos los cascabeles del Polo Norte! ¡Qué bien lo hemos pasado hoy!',
+        'No sabéis lo feliz que me hace ver cómo Davante Castellón se llena poco a poco de ilusión y espíritu navideño. ¡Así da gusto repartir magia!',
+        'Pero tengo una propuesta que os va a encantar... Mañana quiero que saquéis vuestro lado más navideño porque celebramos el DÍA DE LA PRENDA VERDE.',
+        '¡Sí, habéis oído bien! Quiero veros luciendo alguna prenda de color verde: jerséis, camisetas, sudaderas, camisas... ¡Cualquier prenda vale! Lo importante es llenar el centro de color y espíritu navideño.',
+        '¡Mañana va a ser un día de lo más divertido!',
+        'Vuestro elfo, Davantín'
+      ]
+    },
+    16: {
+      title: 'Evaluación de la actividad del día 15 y propuesta de ir de blanco',
+      paragraphs: [
+        '¡Qué alegría tan grande me habéis dado! Después de más de 300 años recorriendo el mundo, pocas cosas consiguen sorprenderme tanto como lo que habéis conseguido hoy en Davante Castellón.',
+        'Estoy muy feliz de ver vuestra ilusión, participación y ganas de formar parte de esta Navidad. Pero la aventura no termina aquí... Mañana os espera un nuevo reto para seguir llenando Davante Castellón de espíritu navideño.',
+        '¡Quiero que mañana vengáis todos con alguna prenda de color blanco! Sí, sí, ¡habéis leído bien! Camisas, jerséis, sudaderas o cualquier detalle blanco será perfecto para llenar nuestro centro de un ambiente navideño muy especial.',
+        '¡Estoy deseando ver cómo llenáis el centro de magia e ilusión!',
+        'Con cariño, Davantín, vuestro elfo navideño.'
+      ]
+    },
+    17: {
+      title: 'Evaluación de la actividad del día 16 y propuesta de almuerzo y votación de puertas',
+      paragraphs: [
+        '¡DE ALMUERZO Y VOTACIÓN DE PUERTAS!',
+        '¡Hoy tengo una noticia que me hace especial ilusión compartir con vosotros! La Navidad también consiste en sentarse juntos, compartir y disfrutar de los pequeños momentos. Por eso, mañana Davante Castellón se llenará de buenos sabores y mejores compañías.',
+        '¡Cada clase organizará su propio almuerzo navideño! Podréis compartirlo con vuestros compañeros de clase o acercaros a otras clases para disfrutar juntos de este momento. ¡Cuantos más seamos, mejor!',
+        'Y para darle un toque de color a esta jornada, ¡quiero que mañana vengáis con alguna prenda de color azul! Camisas, jerséis, sudaderas o cualquier detalle azul será perfecto para seguir llenando Davante de espíritu navideño.',
+        'Y hablando de compartir... ¡también ha llegado el momento de descubrir qué puerta se llevará la victoria! La votación del concurso de puertas estará reservada al alumnado de 2.º de Marketing y Publicidad. El resultado se dará a conocer después de anunciarse durante el almuerzo.',
+        '¡Qué ganas de ver Davante Castellón lleno de ambiente navideño!',
+        'Con mucha ilusión, Davantín, vuestro elfo navideño.'
+      ]
+    },
+    18: {
+      title: 'Apertura de almuerzo y el gran premio del concurso de las puertas',
+      paragraphs: [
+        '¡HOLA, FAMILIA DAVANTE!',
+        '¡Qué rápido ha pasado el tiempo! Desde mi llegada hemos compartido aventuras, llenado cada rincón de creatividad y, sobre todo, hemos conseguido que la magia de la Navidad se sienta en toda la comunidad. ¡Estoy muy orgulloso de todo lo que habéis conseguido!',
+        'Pero ahora llega uno de mis momentos favoritos: ¡los almuerzos navideños! Ha llegado la hora de compartir, disfrutar y celebrar juntos todo lo que hemos vivido durante esta campaña. La cita de 10:15 a 11:25, un momento para disfrutar de la compañía y del espíritu navideño junto a toda la familia DAVANTE.',
+        '¡PERO ESPERAD, QUE TODAVÍA QUEDA ALGO MUY IMPORTANTE! ¡Ha llegado el momento de descubrir cuál será la puerta ganadora de nuestro concurso navideño! El alumnado de segundo de Marketing y Publicidad será el encargado de organizar la votación y dar a conocer el resultado. Durante esta jornada anunciaremos la clase ganadora y haremos entrega de su merecido premio.',
+        '¡Estoy deseando descubrir qué creación conseguirá llevarse este reconocimiento! Así que preparaos para compartir, celebrar y disfrutar, porque la Navidad también consiste en crear recuerdos juntos.',
+        '¡NOS VEMOS EN LOS ALMUERZOS NAVIDEÑOS!',
+        '¡ESTA NAVIDAD, VAMOS A ILUMINAR CADA MESA!'
+      ]
+    },
+    21: {
+      title: 'Entrega de las bolsas solidarias y despedida',
+      paragraphs: [
+        '¡HASTA PRONTO, FAMILIA DAVANTE!',
+        '¡HOLA, FAMILIA DAVANTE! ¡Parece que nuestra aventura está llegando a su fin! Han sido días llenos de creatividad, ilusión, sorpresas y momentos que guardaré con mucho cariño en mi pequeño corazón de elfo.',
+        'Pero antes de emprender mi próximo viaje, tenemos una última misión muy especial: ¡la entrega de nuestras bolsas solidarias! Porque la Navidad no solo consiste en decorar, celebrar y compartir momentos bonitos. También significa ayudar, pensar en los demás y demostrar que, cuando una comunidad se une, puede conseguir cosas maravillosas.',
+        'Quiero agradeceros por haberme recibido con tanta ilusión y por formar parte de esta aventura. Me llevo conmigo cada sonrisa, cada creación y todos los recuerdos que hemos construido juntos.',
+        'Ahora me toca continuar mi camino, pero recordad algo: la magia de la Navidad no desaparece cuando terminan las fiestas, ¡permanece en cada pequeño gesto de solidaridad!',
+        '¡GRACIAS POR HACERME SENTIR PARTE DE LA FAMILIA DAVANTE!',
+        '¡Hasta nuestra próxima aventura!',
+        '¡ESTA NAVIDAD, HEMOS ILUMINADO CADA MESA Y TAMBIÉN MUCHOS CORAZONES!'
+      ]
+    }
+  };
 
   /* ---------- Fecha (Europe/Madrid) ---------- */
   var qs = new URLSearchParams(location.search).get('fecha');
@@ -254,7 +399,7 @@
       b.addEventListener('click', function () {
         opened[d.n] = true;
         renderDoors(lastDay);
-        openLetter();
+        openDay(d);
       });
       li.appendChild(b);
       ul.appendChild(li);
@@ -314,11 +459,36 @@
 
   /* ---------- Carta ---------- */
   var dlg = $('dlg');
-  function openLetter() {
-    if (typeof dlg.showModal === 'function') dlg.showModal(); else dlg.setAttribute('open', '');
+  var pdlg = $('pdlg');
+  var POSTER_IMG = 'imagenes/' + encodeURIComponent('CARTEL-CAMPAÑA-NAVIDAD-_1_.webp');
+  var QUESTION_IMG = 'imagenes/' + encodeURIComponent('Cartel-interrogante.webp');
+
+  function showDialog(node) {
+    if (typeof node.showModal === 'function') node.showModal(); else node.setAttribute('open', '');
+  }
+  function fillLetter(n) {
+    var letter = LETTERS[n];
+    $('dlgTitle').textContent = letter.title;
+    var body = $('dlgBody');
+    body.textContent = '';
+    letter.paragraphs.forEach(function (text) { body.appendChild(el('p', '', text)); });
+  }
+  function openPoster(src, alt) {
+    var img = $('pBig');
+    img.src = src;
+    img.alt = alt;
+    showDialog(pdlg);
+  }
+  function openDay(d) {
+    if (d.n === 1 && mediaOf(1).length > 0) { openGallery(d); return; }
+    if (d.n === 2) { openPoster(QUESTION_IMG, 'Cartel oculto hasta el día de la revelación'); return; }
+    if (d.n === 3) { openPoster(POSTER_IMG, 'Cartel de la campaña: la magia de iluminar cada mesa'); return; }
+    if (LETTERS[d.n]) { fillLetter(d.n); showDialog(dlg); }
   }
   $('dlgClose').addEventListener('click', function () { dlg.close(); });
   dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+  $('pClose').addEventListener('click', function () { pdlg.close(); });
+  pdlg.addEventListener('click', function (e) { if (e.target === pdlg) pdlg.close(); });
 
   /* ---------- Galería (popup) ---------- */
   // window.GALERIA lo genera generar-galeria.js a partir de la carpeta imagenes/.
