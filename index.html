@@ -152,7 +152,7 @@
 
   /* ---------- Configuración ---------- */
   var LAUNCH = Date.parse('2026-12-01T00:00:00+01:00'); // lanzamiento oficial
-  var POSTER = Date.parse('2026-12-02T00:00:00+01:00'); // se revela el cartel
+  var POSTER = Date.parse('2026-12-03T00:00:00+01:00'); // se revela el cartel
   var VOTE_DAY = 18;                                    // votación y decisión definitiva del concurso
   var WINNER = '';                                      // rellenar con el ciclo ganador tras la votaciñon
 
@@ -351,13 +351,14 @@
       img.width = 1061; img.height = 1500;
       box.appendChild(img);
     } 
-    else {
+    
+    /*else {
       var q = el('img', 'poster poster-q');
       q.src = 'imagenes/' + encodeURIComponent('Cartel-interrogante.webp');
       q.alt = 'Cartel oculto hasta el día de la revelación';
       q.width = 1061; q.height = 1500;
       box.appendChild(q);
-    }
+    }*/
   }
 
   function renderDoors(day) {
