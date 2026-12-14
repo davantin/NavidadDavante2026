@@ -177,6 +177,11 @@ window.GALERIA = {
   ],
   "10": [
     {
+      "tipo": "video",
+      "src": "imagenes/10-miniatura.webp",
+      "url": "https://youtube.com/shorts/2ee2w4ONmhc"
+    },
+    {
       "tipo": "foto",
       "src": "imagenes/10-12-2026-1.webp"
     },
