@@ -174,5 +174,72 @@ window.GALERIA = {
       "tipo": "foto",
       "src": "imagenes/09-foto-18.webp"
     }
+  ],
+  "10": [
+    {
+      "tipo": "video",
+      "src": "imagenes/10-miniatura.webp",
+      "url": "https://youtube.com/shorts/2ee2w4ONmhc"
+    },
+    {
+      "tipo": "foto",
+      "src": "imagenes/10-12-2026-1.webp"
+    },
+    {
+      "tipo": "foto",
+      "src": "imagenes/10-12-2026-2.webp"
+    },
+    {
+      "tipo": "foto",
+      "src": "imagenes/10-12-2026-3.webp"
+    },
+    {
+      "tipo": "foto",
+      "src": "imagenes/10-12-2026-4.webp"
+    },
+    {
+      "tipo": "foto",
+      "src": "imagenes/10-12-2026-5.webp"
+    },
+    {
+      "tipo": "foto",
+      "src": "imagenes/10-12-2026-6.webp"
+    },
+    {
+      "tipo": "foto",
+      "src": "imagenes/10-12-2026-7.webp"
+    },
+    {
+      "tipo": "foto",
+      "src": "imagenes/10-12-2026-8.webp"
+    },
+    {
+      "tipo": "foto",
+      "src": "imagenes/10-12-2026-9.webp"
+    },
+    {
+      "tipo": "foto",
+      "src": "imagenes/10-12-2026-10.webp"
+    },
+    {
+      "tipo": "foto",
+      "src": "imagenes/10-12-2026-11.webp"
+    },
+    {
+      "tipo": "foto",
+      "src": "imagenes/10-12-2026-12.webp"
+    },
+    {
+      "tipo": "foto",
+      "src": "imagenes/10-12-2026-13.webp"
+    },
+    {
+      "tipo": "foto",
+      "src": "imagenes/10-12-2026-14.webp"
+    },
+    {
+      "tipo": "foto",
+      "src": "imagenes/10-12-2026-15.webp"
+    }
   ]
 };
