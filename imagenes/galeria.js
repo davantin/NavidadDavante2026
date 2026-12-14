@@ -177,11 +177,6 @@ window.GALERIA = {
   ],
   "10": [
     {
-      "tipo": "video",
-      "src": "imagenes/10-miniatura.webp",
-      "url": "https://youtube.com/shorts/2ee2w4ONmhc"
-    },
-    {
       "tipo": "foto",
       "src": "imagenes/10-12-2026-1.webp"
     },
@@ -240,6 +235,22 @@ window.GALERIA = {
     {
       "tipo": "foto",
       "src": "imagenes/10-12-2026-15.webp"
-    }
+    },
+    {
+      "tipo": "foto",
+      "src": "imagenes/10-12-2026-16.webp"
+    },
+    {
+      "tipo": "foto",
+      "src": "imagenes/10-12-2026-17.webp"
+    },
+    {
+      "tipo": "foto",
+      "src": "imagenes/10-12-2026-18.webp"
+    },
+    {
+      "tipo": "foto",
+      "src": "imagenes/10-12-2026-19.webp"
+    },
   ]
 };
